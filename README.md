@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hanming
+# Han Ming
 
 ### Senior Full Stack Software Engineer
 
